@@ -1,0 +1,78 @@
+body { background-color: #21c8e6d3;
+}
+
+.header-box h1 {
+    font-size: 50px;       
+    color: #febd17;    
+    text-align: center;
+    text-shadow: 4px 4px #2e2200; 
+    margin-top: 10px;
+    font-family: 'Arial Black', sans-serif;
+}
+
+.tagline {
+    font-size: 20px;
+    color: #ffffff; 
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+.tagline {
+    font-size: 20px; 
+    font-weight: bold;
+    color: #75ff5a; 
+}
+
+p {
+    font-size: 2px
+    line-height: 1.6; 
+}
+
+h2 {
+    font-size: 2.5rem;
+    color: #ffc507;
+    text-shadow: 2px 2px 4px rgb(0, 177, 184);
+}
+
+body {
+    /* This sets the base size for the whole page */
+    font-size: 18px; 
+}
+
+p {
+    /* 1.4rem means '1.4 times the base size' */
+    font-size: 1.4rem; 
+    margin-bottom: 20px;
+}
+
+li {
+    /* This makes your 'Quick Facts' list bigger too! */
+    font-size: 1.2rem;
+}
+
+.grid-gallery img {
+    width: 100%;
+    height: 300px;      /* Forces them to the same height */
+    object-fit: contain; /* Keeps the whole character visible */
+    background-color: #269add; /* Fills the "empty" space with ocean blue */
+    border: 5px solid #febd17;
+    border-radius: 15px;
+}
+
+.grid-gallery img, .item img, .award-item img {
+    width: 300px;        /* Forces same width */
+    height: 300px;       /* Forces same height */
+    object-fit: contain; /* Keeps images from looking stretched */
+    background-color: #269add; /* Your blue background */
+    border: 5px solid #febd17; /* Your yellow border */
+    border-radius: 15px;
+     /* Put on own line */
+  
+}
+
+.side-grid {
+    display: grid;
+}
+
